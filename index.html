@@ -1,0 +1,916 @@
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      苏州大成运和智能科技 - 领先的移动机器人与智能物流解决方案提供商
+    </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#165DFF",
+              secondary: "#36CFC9",
+              dark: "#1D2129",
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style type="text/tailwindcss">
+      @layer utilities {
+        .content-auto {
+          content-visibility: auto;
+        }
+        .text-gradient {
+          background-clip: text;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+        }
+        .scroll-smooth {
+          scroll-behavior: smooth;
+        }
+      }
+    </style>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(22, 93, 255, 0.15);
+      }
+      .nav-scrolled {
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body class="font-sans text-dark bg-gray-50 scroll-smooth">
+    <!-- 导航栏 -->
+    <nav
+      id="navbar"
+      style="background-color: white"
+      class="fixed w-full top-0 z-50 transition-all duration-300 py-4"
+    >
+      <div
+        class="container mx-auto px-4 md:px-8 flex justify-between items-center"
+      >
+        <div class="flex items-center space-x-2">
+          <img
+            src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/886e1f1fcbba4adbb07c5d478e2e6835~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=202605221112075EF1C848937BDF902FF1&amp;rrcfp=e75484ac&amp;x-expires=1780024327&amp;x-signature=r3BSnZg0hsf4lTI9YRdeaPKXk%2FY%3D"
+            alt="大成运和Logo"
+            class="h-10"
+          />
+          <span class="text-xl font-bold text-primary">大成运和</span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+          <a
+            href="#home"
+            class="text-gray-700 hover:text-primary transition-colors"
+            >首页</a
+          >
+          <a
+            href="#products"
+            class="text-gray-700 hover:text-primary transition-colors"
+            >产品中心</a
+          >
+          <a
+            href="#solutions"
+            class="text-gray-700 hover:text-primary transition-colors"
+            >解决方案</a
+          >
+          <a
+            href="#cases"
+            class="text-gray-700 hover:text-primary transition-colors"
+            >成功案例</a
+          >
+          <a
+            href="#about"
+            class="text-gray-700 hover:text-primary transition-colors"
+            >关于我们</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-700 hover:text-primary transition-colors"
+            >联系我们</a
+          >
+        </div>
+        <button class="md:hidden text-gray-700">
+          <i class="fa fa-bars text-xl"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- 首页Banner -->
+    <section
+      id="home"
+      style="background-color: #183750; background-image: none"
+      class="relative h-screen flex items-center bg-gradient-to-br from-primary/90 to-primary overflow-hidden"
+    >
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute w-96 h-96 rounded-full bg-white/20 -top-20 -left-20"
+        ></div>
+        <div
+          class="absolute w-96 h-96 rounded-full bg-white/20 bottom-20 right-20"
+        ></div>
+      </div>
+      <div class="container mx-auto px-4 md:px-8 relative z-10">
+        <div class="max-w-3xl">
+          <h1
+            class="text-[clamp(2.5rem,5vw,4rem)] font-bold text-white leading-tight mb-6"
+          >
+            引领智能物流<br />
+            <span class="text-gradient bg-gradient-to-r from-white to-secondary"
+              >开启无人运输新时代</span
+            >
+          </h1>
+          <p class="text-xl text-white/90 mb-8">
+            苏州大成运和智能科技，专注于L4级自动驾驶技术，为厂区、电厂、机场等复杂场景提供全链路无人化物流解决方案
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a
+              href="#products"
+              class="px-8 py-3 bg-white text-primary font-medium rounded-lg hover:bg-gray-100 transition-colors"
+            >
+              了解产品
+            </a>
+            <a
+              href="#contact"
+              class="px-8 py-3 bg-transparent border-2 border-white text-white font-medium rounded-lg hover:bg-white/10 transition-colors"
+            >
+              联系我们
+            </a>
+          </div>
+        </div>
+      </div>
+      <div
+        class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce"
+      >
+        <i class="fa fa-chevron-down text-2xl"></i>
+      </div>
+    </section>
+
+    <!-- 数据概览 -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center fade-in">
+            <div class="text-4xl font-bold text-primary mb-2">24+</div>
+            <div class="text-gray-600">核心技术专利</div>
+          </div>
+          <div class="text-center fade-in">
+            <div class="text-4xl font-bold text-primary mb-2">300+</div>
+            <div class="text-gray-600">落地运营车辆</div>
+          </div>
+          <div class="text-center fade-in">
+            <div class="text-4xl font-bold text-primary mb-2">50+</div>
+            <div class="text-gray-600">万公里运营里程</div>
+          </div>
+          <div class="text-center fade-in">
+            <div class="text-4xl font-bold text-primary mb-2">50+</div>
+            <div class="text-gray-600">服务客户数量</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 产品中心 -->
+    <section id="products" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 fade-in">
+          <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">
+            我们的产品
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            覆盖多场景的无人运输产品，从机场到电厂，从现有成熟产品到未来规划，为不同行业提供定制化无人运输能力
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- 机场无人牵引车（规划中） -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div class="h-56 overflow-hidden relative">
+              <img
+                src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/bf8625e93ca44d45bd21e4503dc7d9a6~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=202605221624374B6060D8B24285B91879&amp;rrcfp=e75484ac&amp;x-expires=1780043078&amp;x-signature=ZEUwZYsM56nOc25gvQTTcQS2iDI%3D"
+                alt="机场无人牵引车"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute top-3 right-3 bg-primary text-white text-xs px-3 py-1 rounded-full"
+              ></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">机场无人牵引车</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                L4级机场无人牵引车，实现机场行李/货物全流程无人化运输，满足机坪全场景、全天候作业需求
+              </p>
+              <a
+                href="#airport-solution"
+                class="text-primary text-sm font-medium flex items-center"
+              >
+                了解更多 <i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 厂区无人牵引车 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div class="h-56 overflow-hidden">
+              <img
+                src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/2c783b09c4c34dd08e5772fa5c4f63db~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=2026052120044917B54786FB27B0113F75&amp;rrcfp=e75484ac&amp;x-expires=1779969890&amp;x-signature=%2BrkLUDaSQs6eTLBOIunEJKmG1Zc%3D"
+                alt="厂区无人牵引车"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">厂区无人牵引车</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                运和系列1T/3T/6T/10T厂区无人牵引车，全自动无人化运输，适配厂区复杂场景，已落地运营近300台
+              </p>
+              <a
+                href="#factory-solution"
+                class="text-primary text-sm font-medium flex items-center"
+              >
+                了解更多 <i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 电厂无人运渣车 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div class="h-56 overflow-hidden">
+              <img
+                src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/9e9bc5665f734e3ab94949d57c28ce4b~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=20260522162637DAB8B8EC8813F2B8B8E9&amp;rrcfp=e75484ac&amp;x-expires=1780043198&amp;x-signature=CwK3WZkWNYyUekvZJ7iEniy4cvA%3D"
+                alt="电厂无人运渣车"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">电厂无人运渣车</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                运和系列30T无人运渣车，实现电厂运渣全流程无人化，填补国内空白，已成功落地运营
+              </p>
+              <a
+                href="#power-solution"
+                class="text-primary text-sm font-medium flex items-center"
+              >
+                了解更多 <i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 智能调度系统 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div
+              class="h-56 overflow-hidden bg-gradient-to-br from-primary/80 to-primary flex items-center justify-center"
+            >
+              <img
+                src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/73e4ec2c2d934f178d79a23a9ac29457~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=202605221743518607CF2C752524A6880C&rrcfp=e75484ac&x-expires=1780047832&x-signature=LaMkYiIz7rKNLz5%2FTiZIag3y%2FHU%3D"
+                alt="智能调度系统"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">智能调度系统</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                云控调度管理平台，实现多车协同、设备联动、智能调度，全流程无人化黑灯作业
+              </p>
+              <a
+                href="#solutions"
+                class="text-primary text-sm font-medium flex items-center"
+              >
+                了解更多<i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 解决方案 -->
+    <section id="solutions" class="py-20 bg-white">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 fade-in">
+          <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">
+            行业解决方案
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            针对不同行业的复杂场景，提供定制化的全链路无人化解决方案，帮助企业降本增效，实现智能化升级
+          </p>
+        </div>
+
+        <!-- 机场无人物流 -->
+        <div
+          id="airport-solution"
+          class="flex flex-col md:flex-row items-center gap-12 mb-20 fade-in"
+        >
+          <div class="md:w-1/2">
+            <img
+              src="https://p26-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/3457bb8cbb8c4068ba4801db42e68ac7~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=202605221627163287788BDA33E28439B1&amp;rrcfp=e75484ac&amp;x-expires=1780043237&amp;x-signature=M0HNcIl6vgoq0WjSWBLwHCjAJyc%3D"
+              alt="机场无人物流"
+              class="rounded-2xl shadow-xl w-full"
+            />
+          </div>
+          <div class="md:w-1/2">
+            <span class="text-primary font-medium"></span>
+            <h3 class="text-2xl font-bold mt-2 mb-4">机场无人物流解决方案</h3>
+            <p class="text-gray-600 mb-6">
+              针对机场机坪复杂作业场景，打造"无人牵引车+智能调度+设备自动化"的一体化解决方案，
+              实现机场行李、货物的全流程无人化转运，解决机场作业效率低、人工成本高、安全风险大等痛点，
+              支持24小时全天候无人作业，助力机场智慧化升级。
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>机坪全场景适配，应对复杂作业环境</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>全流程无人化，装卸转运全链路自动化</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>多车协同调度，高效完成大规模转运任务</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>24小时全天候作业，提升机场运营效率</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 厂区无人物流 -->
+        <div
+          id="factory-solution"
+          class="flex flex-col md:flex-row-reverse items-center gap-12 mb-20 fade-in"
+        >
+          <div class="md:w-1/2">
+            <img
+              src="https://aka.doubaocdn.com/s/sgIU1wSZB1"
+              alt="厂区无人物流"
+              class="rounded-2xl shadow-xl w-full"
+            />
+          </div>
+          <div class="md:w-1/2">
+            <span class="text-primary font-medium">成熟落地</span>
+            <h3 class="text-2xl font-bold mt-2 mb-4">厂区无人物流解决方案</h3>
+            <p class="text-gray-600 mb-6">
+              针对制造业厂区复杂物流场景，提供"无人牵引车+物流规划+系统集成"的一体化解决方案，
+              实现厂区物料、成品的全自动无人转运，解决传统物流效率低、成本高、管理难等问题，
+              已在汽车、电子、食品等多个行业成功落地，帮助客户降本增效超过30%。
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>人车混流场景适配，自主避障安全可靠</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>与MES/WMS等系统无缝对接，全链路协同</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>多车智能调度，优化道口利用率提升15%</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>室内外无缝定位，全厂区覆盖无死角</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 电厂无人运渣 -->
+        <div
+          id="power-solution"
+          class="flex flex-col md:flex-row items-center gap-12 fade-in"
+        >
+          <div class="md:w-1/2">
+            <img
+              src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/7c93048ff9a24ae2abc7ecee04ba4005~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=20260522162819338FAF4A61A86E362986&amp;rrcfp=e75484ac&amp;x-expires=1780043300&amp;x-signature=r6PKFCRx%2BkW7vgEPZXl%2FIg%2Bxhjo%3D"
+              alt="电厂无人运渣"
+              class="rounded-2xl shadow-xl w-full"
+            />
+          </div>
+          <div class="md:w-1/2">
+            <span class="text-primary font-medium">标杆案例</span>
+            <h3 class="text-2xl font-bold mt-2 mb-4">电厂无人运渣解决方案</h3>
+            <p class="text-gray-600 mb-6">
+              针对电厂运渣场景，打造国内首个全流程无人运渣系统，通过"无人运渣车+设备自动化+AI智能调度"
+              的一体化技术架构，实现装渣、转运、卸渣、充电全流程无人化黑灯作业，解决电厂运渣工作环境差、
+              人工成本高、安全风险大等痛点，该项目获得国家科技成果奖，达到国际先进水平。
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>高温多尘场景适配，稳定可靠运行</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>全流程无人化，实现黑灯工厂作业</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>智能设备联动，自动完成装卸渣作业</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>
+                <span>降低人力成本超过10%，提升运营效率</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 成功案例 -->
+    <section id="cases" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 fade-in">
+          <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">
+            成功案例
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            我们的解决方案已在多个行业成功落地，帮助众多头部企业实现了物流智能化升级
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- 上汽通用五菱 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div class="h-48 overflow-hidden">
+              <img
+                src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/3f817404e7d1447eaafe9ab3711e1fc4~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=20260522164041B13F8F3B77BA6F4EFA27&amp;rrcfp=e75484ac&amp;x-expires=1780044042&amp;x-signature=J9ImvQxKRMt4lQtfjVk7kV8hVeo%3D"
+                alt="上汽通用五菱项目"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">上汽通用五菱项目</h3>
+              <p class="text-gray-600 text-sm">
+                交付无人牵引车260多台，开发线路50余条，累计运行里程超50万公里，
+                实现厂区物流全流程无人化，帮助客户大幅降低物流成本。
+              </p>
+            </div>
+          </div>
+
+          <!-- 国能宿迁电厂 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div class="h-48 overflow-hidden">
+              <img
+                src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/459ef27321d04b8b8884548157e8e26f~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=202605221632055AE913E436EC8D52F286&amp;rrcfp=e75484ac&amp;x-expires=1780043526&amp;x-signature=y2vPzR3G%2B4GTOVYvobZEh6qGGqQ%3D"
+                alt="国能宿迁电厂项目"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">国能宿迁电厂项目</h3>
+              <p class="text-gray-600 text-sm">
+                国内首个全流程无人运渣系统，实现装渣、转运、卸渣全流程无人化，
+                节约人工4人，优化道口利用率超过15%，获得国家科技成果奖。
+              </p>
+            </div>
+          </div>
+
+          <!-- 福田潍坊工厂 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div
+              class="h-48 overflow-hidden bg-gray-100 flex items-center justify-center"
+            >
+              <img
+                src="https://p26-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/06cce2331c8847419821d30656cf2c5c~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=202605221745004F893C1DCAE35B71F2C6&rrcfp=e75484ac&x-expires=1780047903&x-signature=E6nKnmU0iP9fgQJozUOOCuRNkO0%3D"
+                alt="福田潍坊工厂项目"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">福田潍坊工厂项目</h3>
+              <p class="text-gray-600 text-sm">
+                为福田潍坊工厂提供2+12台无人牵引车及物流调度平台，
+                实现厂区物料的全自动转运，助力工厂智能化升级。
+              </p>
+            </div>
+          </div>
+
+          <!-- 海纳川项目 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div
+              class="h-48 overflow-hidden bg-gray-100 flex items-center justify-center"
+            >
+              <img
+                src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/dcd3820c57e14bae97e4bcb1a72406b3~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=202605221745441B4C5DA1F4F45E50ECBE&rrcfp=e75484ac&x-expires=1780047945&x-signature=KsjuQb4d0QGNccmJDeI5q%2Bhph9A%3D"
+                alt="海纳川河北工厂项目"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">海纳川河北工厂项目</h3>
+              <p class="text-gray-600 text-sm">
+                交付2+8台无人牵引车及物流调度平台，
+                实现汽车零部件厂区的无人化物流转运，提升供应链效率。
+              </p>
+            </div>
+          </div>
+
+          <!-- 上汽大通项目 -->
+          <div
+            class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in"
+          >
+            <div
+              class="h-48 overflow-hidden bg-gray-100 flex items-center justify-center"
+            >
+              <img
+                height="100%"
+                src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/42ee428a04414ff988e87b9e8c05ccce~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260522174658188E92228D347572A1EA&rrcfp=e75484ac&x-expires=1780048019&x-signature=Ixql%2FhxINrLYUoSqH%2FbZdnB9ocY%3D"
+                alt=" 上汽大通南京工厂项目"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">上汽大通南京工厂项目</h3>
+              <p class="text-gray-600 text-sm">
+                提供4+3台无人牵引车及无人清扫车试点，二期将扩展至100+台，
+                打造全厂区无人化物流体系。
+              </p>
+            </div>
+          </div>
+
+          <!-- 更多案例 -->
+          <div
+            class="bg-primary/5 rounded-2xl overflow-hidden shadow-lg card-hover fade-in border-2 border-dashed border-primary/30 flex items-center justify-center"
+          >
+            <div class="text-center p-6">
+              <i class="fa fa-plus-circle text-4xl text-primary/70 mb-3"></i>
+              <p class="text-primary font-medium">更多案例正在落地中</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 bg-white">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="md:w-1/2 fade-in">
+            <img
+              src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/1bb1c7c0f3c94af28804b6361257b883~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=202605221643015D76E05E596A77322F2A&amp;rrcfp=e75484ac&amp;x-expires=1780044181&amp;x-signature=w93T9aiMcatLI6aFD9wiWA6djNc%3D"
+              alt="关于我们"
+              class="rounded-2xl shadow-xl w-full"
+            />
+          </div>
+          <div class="md:w-1/2 fade-in">
+            <span class="text-primary font-medium">关于大成运和</span>
+            <h2 class="text-2xl font-bold mt-2 mb-4">
+              领先的复杂场景移动机器人企业
+            </h2>
+            <p class="text-gray-600 mb-4">
+              苏州大成运和智能科技有限公司成立于2022年11月，位于苏州市相城区AI+交通产业园，
+              是一家行业领先的无人物流机器人研发制造及智能物流解决方案提供商。
+            </p>
+            <p class="text-gray-600 mb-6">
+              公司专注于L4级自动驾驶技术，依托团队丰富的项目实施经验，为厂区、电厂、机场等
+              复杂场景提供全链路数智化物流解决方案。目前我们已落地运营近300辆无人车，
+              服务了上汽通用五菱、国能集团、福田汽车等众多头部客户，累计运营里程超过50万公里。
+            </p>
+            <p class="text-gray-600 mb-6">
+              我们与清华大学苏州汽车研究院建立了深度战略合作，拥有24项核心技术专利，
+              1项国家级科技成果，致力于通过技术创新，推动无人化物流的规模化落地，
+              帮助企业实现降本增效，打造智慧未来。
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <div class="flex items-center">
+                <i class="fa fa-check text-primary mr-2"></i>
+                <span>国家高新技术企业</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fa fa-check text-primary mr-2"></i>
+                <span>清华大学产学研合作</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fa fa-check text-primary mr-2"></i>
+                <span>国家级科技成果</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fa fa-check text-primary mr-2"></i>
+                <span>全栈自研核心技术</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 fade-in">
+          <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">
+            联系我们
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            如果您对我们的产品和解决方案感兴趣，欢迎联系我们，我们将为您提供专业的定制化服务
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="fade-in">
+            <form class="bg-white p-8 rounded-2xl shadow-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <label class="block text-gray-700 text-sm font-medium mb-2"
+                    >姓名</label
+                  >
+                  <input
+                    type="text"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                    placeholder="请输入您的姓名"
+                  />
+                </div>
+                <div>
+                  <label class="block text-gray-700 text-sm font-medium mb-2"
+                    >公司</label
+                  >
+                  <input
+                    type="text"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                    placeholder="请输入您的公司名称"
+                  />
+                </div>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <label class="block text-gray-700 text-sm font-medium mb-2"
+                    >邮箱</label
+                  >
+                  <input
+                    type="email"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                    placeholder="请输入您的邮箱"
+                  />
+                </div>
+                <div>
+                  <label class="block text-gray-700 text-sm font-medium mb-2"
+                    >电话</label
+                  >
+                  <input
+                    type="tel"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                    placeholder="请输入您的联系电话"
+                  />
+                </div>
+              </div>
+              <div class="mb-6">
+                <label class="block text-gray-700 text-sm font-medium mb-2"
+                  >留言</label
+                >
+                <textarea
+                  rows="4"
+                  class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                  placeholder="请输入您的需求或问题"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="w-full py-3 bg-primary text-white font-medium rounded-lg hover:bg-primary/90 transition-colors"
+              >
+                提交咨询
+              </button>
+            </form>
+          </div>
+          <div class="fade-in">
+            <div class="space-y-8">
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fa fa-map-marker text-primary text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold mb-1">公司地址</h3>
+                  <p class="text-gray-600">江苏省苏州市相城区AI+交通产业园</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fa fa-envelope text-primary text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold mb-1">商务邮箱</h3>
+                  <p class="text-gray-600">business@dachengyunhe.com</p>
+                </div>
+              </div>
+              <!-- <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fa fa-phone text-primary text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold mb-1"></h3>
+                  <p class="text-gray-600"></p>
+                </div>
+              </div> -->
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fa fa-clock-o text-primary text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold mb-1">工作时间</h3>
+                  <p class="text-gray-600">周一至周五 9:00-18:00</p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 p-6 bg-primary/5 rounded-2xl">
+              <h3 class="text-lg font-bold mb-4">合作客户</h3>
+              <div class="flex flex-wrap gap-4">
+                <div class="px-4 py-2 bg-white rounded-lg text-sm">
+                  上汽通用五菱
+                </div>
+                <div class="px-4 py-2 bg-white rounded-lg text-sm">
+                  国能集团
+                </div>
+                <div class="px-4 py-2 bg-white rounded-lg text-sm">
+                  福田汽车
+                </div>
+                <div class="px-4 py-2 bg-white rounded-lg text-sm">
+                  上汽大通
+                </div>
+                <div class="px-4 py-2 bg-white rounded-lg text-sm">海纳川</div>
+                <div class="px-4 py-2 bg-white rounded-lg text-sm">
+                  清华大学
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+          <div>
+            <div class="flex items-center space-x-2 mb-4">
+              <img
+                src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/6dc5e8354998474aacd191fe7d1cb744~tplv-a9rns2rl98-image.image?lk3s=8e244e95&amp;rcl=20260522164422A7DC9662C4AA89843577&amp;rrcfp=e75484ac&amp;x-expires=1780044263&amp;x-signature=1vLf05v2IUifNNXzQHOsRPMG568%3D"
+                alt="大成运和Logo"
+                class="h-8"
+              />
+              <span class="text-xl font-bold">大成运和</span>
+            </div>
+            <p class="text-gray-400 text-sm">
+              领先的复杂场景下移动机器人制造应用企业，致力于推动无人化物流的规模化落地
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">产品中心</h4>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li>
+                <a href="#products" class="hover:text-white transition-colors"
+                  >机场无人牵引车</a
+                >
+              </li>
+              <li>
+                <a href="#products" class="hover:text-white transition-colors"
+                  >厂区无人牵引车</a
+                >
+              </li>
+              <li>
+                <a href="#products" class="hover:text-white transition-colors"
+                  >电厂无人运渣车</a
+                >
+              </li>
+              <li>
+                <a href="#products" class="hover:text-white transition-colors"
+                  >智能调度系统</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">解决方案</h4>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li>
+                <a href="#solutions" class="hover:text-white transition-colors"
+                  >机场无人物流</a
+                >
+              </li>
+              <li>
+                <a href="#solutions" class="hover:text-white transition-colors"
+                  >厂区无人物流</a
+                >
+              </li>
+              <li>
+                <a href="#solutions" class="hover:text-white transition-colors"
+                  >电厂无人运渣</a
+                >
+              </li>
+              <li>
+                <a href="#solutions" class="hover:text-white transition-colors"
+                  >定制化解决方案</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">联系我们</h4>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li>地址：苏州市相城区AI+交通产业园</li>
+              <li>邮箱：business@dachengyunhe.com</li>
+              <li></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm"
+        >
+          <p>© 2026 苏州大成运和智能科技有限公司 版权所有</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // #183750
+      // 导航栏滚动效果
+      window.addEventListener("scroll", function () {
+        const navbar = document.getElementById("navbar");
+        if (window.scrollY > 50) {
+          navbar.classList.add("nav-scrolled");
+        } else {
+          navbar.classList.remove("nav-scrolled");
+        }
+      });
+
+      // 渐入动画
+      const fadeElements = document.querySelectorAll(".fade-in");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        },
+        {
+          threshold: 0.1,
+        },
+      );
+
+      fadeElements.forEach((element) => {
+        observer.observe(element);
+      });
+
+      // 表单提交
+      document.querySelector("form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        alert("感谢您的咨询，我们会尽快与您联系！");
+        this.reset();
+      });
+    </script>
+  </body>
+</html>
